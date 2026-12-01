@@ -1,19 +1,19 @@
-
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:flutter_application_1/main.dart';
 
+//commit in new branch
 class Car {
   String model;
   String color;
 
-  Car({required this.model , required this.color});
-  factory Car.dataFiltter({required String model  , required String Color}){
-    return Car(model: model,color: Color);
+  Car({required this.model, required this.color});
+  factory Car.dataFiltter({required String model, required String Color}) {
+    return Car(model: model, color: Color);
   }
-
 }
+
 void main() {
   testWidgets('Counter increments smoke test', (WidgetTester tester) async {
     // Build our app and trigger a frame.
